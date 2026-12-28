@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia",
+  "description": "Flagship offline-capable music player with real 10/32-band Web Audio DSP equalization, dynamic Liquid Glass interface, local audio metadata parsing, synchronized lyrics, and smart playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
